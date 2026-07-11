@@ -1,0 +1,10 @@
+[package]
+name = "difference-in-calendar-days"
+version = "0.1.0"
+edition = "2021"
+description = "Rust port of date-fns `differenceInCalendarDays`, kept byte-for-byte behaviour-compatible with the TypeScript baseline in pkgs/core/src/differenceInCalendarDays."
+license = "MIT"
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["std", "clock"] }
+chrono-tz = "0.9"
